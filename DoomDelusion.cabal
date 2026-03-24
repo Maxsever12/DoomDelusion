@@ -1,0 +1,17 @@
+cabal-version:      2.4
+name:               DoomDelusion
+version:            0.1.0.0
+synopsis:           A raycasting game engine in Haskell
+author:             Tyson
+build-type:         Simple
+
+executable DoomDelusion
+    main-is:          Main.hs
+    build-depends:    base >=4.16,
+                      ansi-terminal >=0.9,
+                      containers,
+                      process,
+                      text
+    hs-source-dirs:   .
+    default-language: Haskell2010
+    ghc-options:      -O2 -Wall

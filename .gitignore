@@ -1,0 +1,14 @@
+# Cabal/Stack build artifacts
+dist-newstyle/
+
+# GHC interface/object files
+*.hi
+*.o
+
+# Built executable from local ghc command
+DoomDelusion
+
+# Common editor/OS cruft
+*.swp
+*.swo
+.DS_Store
